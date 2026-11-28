@@ -1,86 +1,100 @@
-<main class="relative w-full min-h-screen bg-zinc-900 font-mono text-white px-4 pb-4 pt-20 sm:px-6 sm:pb-6 sm:pt-24 overflow-hidden">
-
-  
-
-  <!-- Opcional: Una segunda mancha con la misma textura más abajo para equilibrar -->
-  <div class="absolute bottom-1/2 left-1/4 w-[220px] h-[280px] sm:w-[400px] sm:h-[500px] opacity-20 pointer-events-none overflow-hidden rounded-full">
-    <img src="/assets/volcano_texture2.png" alt="Lava Texture" class="w-full h-full object-cover rounded-full [mask-image:radial-gradient(circle,_black_40%,_transparent_80%)]">
+<main class="home-main">
+  <!-- Segunda mancha con textura -->
+  <div class="texture-blob texture-blob--volcano">
+    <img
+      src="/assets/volcano_texture2.png"
+      alt="Lava Texture"
+      class="texture-img texture-img--volcano"
+    />
   </div>
 
-  <div class="absolute bottom-1/4 right-1/4 w-[220px] h-[280px] sm:w-[400px] sm:h-[500px] opacity-15 pointer-events-none">
-    <img src="/assets/cesar.jpg" alt="Lava Texture" class="w-full h-full object-cover [mask-image:radial-gradient(ellipse_at_center,_black_15%,_black_80%,_transparent_100%)] [-webkit-mask-image:radial-gradient(ellipse_at_center,_black_15%,_black_45%,_transparent_75%)]">
+  <div class="texture-blob texture-blob--cesar">
+    <img
+      src="/assets/cesar.jpg"
+      alt="Lava Texture"
+      class="texture-img texture-img--cesar"
+    />
   </div>
 
-
-
-  <div class="max-w-5xl mx-auto space-y-4 sm:space-y-6">
-
+  <div class="home-container">
     <!-- Main container for image, role and social networks -->
-    <div class="relative flex flex-col items-center text-center">
-
+    <div class="hero-section">
       <!-- Imagen decorativa a la derecha en todas las resoluciones -->
-      <div class="block absolute top-2 right-0 sm:top-0 sm:right-2 lg:right-4 xl:right-12 w-30 h-30 sm:w-50 sm:h-50 lg:w-56 lg:h-56 xl:w-64 xl:h-64 opacity-50 pointer-events-none overflow-hidden">
+      <div class="diablo-decor">
         <img
           src="/assets/diablo.jpg"
           alt="Diablo"
-          class="w-full h-full object-cover mix-blend-lighten"
-        >
-        <div class="absolute inset-0 bg-[radial-gradient(circle,_transparent_45%,_#18181b_95%)] pointer-events-none"></div>
+          class="diablo-decor__img"
+        />
+        <div class="diablo-decor__vignette"></div>
       </div>
 
-      <img class="relative z-10 w-28 h-28 sm:w-32 sm:h-32 md:w-40 md:h-40 rounded-[10px] object-cover" src="/assets/itsme.jpeg" alt="This is me">
-    
+      <img
+        class="profile-avatar"
+        src="/assets/itsme.jpeg"
+        alt="This is me"
+      />
+
       <!-- Name and title -->
-      <div class="relative z-10 p-4 sm:p-5">
-        <h1 class="text-xl sm:text-2xl font-bold">Hi! I'm Daniel Díaz García</h1>
-        <p class="text-base sm:text-lg">Software Engineer</p>
+      <div class="hero-header">
+        <h1 class="hero-title">Hi! I'm Daniel Díaz García</h1>
+        <p class="hero-subtitle">Software Engineer</p>
       </div>
 
       <!-- Description card -->
-      <div class="bg-zinc-900/10 backdrop-blur-sm p-4 sm:p-5 rounded-[10px] w-full mt-4 text-left border border-white/40 shadow-lg hover:shadow-2xl transition-all duration-300 opacity-100 backdrop-blur-sm">
-        <p>Computer Engineer from the University of Las Palmas de Gran Canaria with professional experience as a full-stack developer
-           in the automotive sector. At Aplicaciones Informáticas Domingo Alonso I worked on migrating the SIMA DMS platform to the web,
-            moving business logic from SQL stored procedures to C# with .NET, and integrating systems with ERPs and tax authorities 
-            across different countries.</p>
+      <div class="glass-card glass-card--bio">
+        <p>
+          Computer Engineer from the University of Las Palmas de Gran Canaria with professional experience as a full-stack developer
+          in the automotive sector. At Aplicaciones Informáticas Domingo Alonso I worked on migrating the SIMA DMS platform to the web,
+          moving business logic from SQL stored procedures to C# with .NET, and integrating systems with ERPs and tax authorities
+          across different countries.
+        </p>
       </div>
     </div>
 
     <!-- Container for experience and personal data -->
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
-      <div class="flex flex-col justify-between bg-zinc-900/10 backdrop-blur-sm p-4 sm:p-5 rounded-[10px] border border-white/40 shadow-lg hover:shadow-2xl transition-all duration-300">
+    <div class="bento-grid bento-grid--two-cols">
+      <div class="glass-card glass-card--experience">
         <div>
-          <h2 class="font-bold text-lg mb-2">Experience</h2>
-          <p class="mb-2">Associate Engineer at Aplicaciones Informáticas Domingo Alonso (08/2025 - 08/2026)</p>
-          <p>Intern Engineer at Aplicaciones Informáticas Domingo Alonso (06/2024 - 08/2024)</p>
+          <h2 class="card-title">Experience</h2>
+          <p class="experience-item experience-item--spaced">
+            Associate Engineer at Aplicaciones Informáticas Domingo Alonso (08/2025 - 08/2026)
+          </p>
+          <p class="experience-item">
+            Intern Engineer at Aplicaciones Informáticas Domingo Alonso (06/2024 - 08/2024)
+          </p>
         </div>
-        <div class="mt-4 pt-3 border-t border-white/15 flex flex-wrap items-center justify-between gap-2 text-md text-white font-mono">
+
+        <div class="card-footer">
           <span>Open to new opportunities</span>
           <a
             href="/assets/CV_DanielDiaz.pdf"
             download
-            class="underline hover:text-white transition-colors"
+            class="cv-link"
           >
             Download CV ↗
           </a>
         </div>
       </div>
-      <div class="flex flex-col bg-zinc-900/10 backdrop-blur-sm p-4 sm:p-5 rounded-[10px] border border-white/40 shadow-lg hover:shadow-2xl transition-all duration-300">
-        <h2 class="font-bold text-lg mb-2">Personal Data</h2>
+
+      <div class="glass-card">
+        <h2 class="card-title">Personal Data</h2>
         <p>Location: Las Palmas de Gran Canaria, Spain</p>
         <p>Email: danieldiaz.g98@gmail.com</p>
       </div>
     </div>
 
     <!-- Skills Container 1 -->
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
-      <div class="flex flex-col bg-zinc-900/10 backdrop-blur-sm p-4 sm:p-5 rounded-[10px] border border-white/40 shadow-lg hover:shadow-2xl transition-all duration-300">
-        <h2 class="font-bold text-lg mb-2">Frontend</h2>
+    <div class="bento-grid bento-grid--two-cols">
+      <div class="glass-card">
+        <h2 class="card-title">Frontend</h2>
         <p>Languages: HTML, CSS, Typescript, Javascript</p>
         <p>Frameworks: Angular, React</p>
         <p>Styles: Tailwind CSS, Bootstrap</p>
       </div>
-      <div class="flex flex-col bg-zinc-900/10 backdrop-blur-sm p-4 sm:p-5 rounded-[10px] border border-white/40 shadow-lg hover:shadow-2xl transition-all duration-300">
-        <h2 class="font-bold text-lg mb-2">Backend</h2>
+
+      <div class="glass-card">
+        <h2 class="card-title">Backend</h2>
         <p>Languages: C#, Java, Python</p>
         <p>Frameworks: .NET, ASP .NET Core, Entity Framework Core, FastAPI</p>
         <p>Testing: NUnit, xUnit, NSubstitute</p>
@@ -88,27 +102,29 @@
     </div>
 
     <!-- Skills Container 2 -->
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
-      <div class="flex flex-col bg-zinc-900/10 backdrop-blur-sm p-4 sm:p-5 rounded-[10px] border border-white/40 shadow-lg hover:shadow-2xl transition-all duration-300">
-        <h2 class="font-bold text-lg mb-2">Databases</h2>
+    <div class="bento-grid bento-grid--three-cols">
+      <div class="glass-card">
+        <h2 class="card-title">Databases</h2>
         <p>SQL Server</p>
         <p>PostgreSQL</p>
         <p>Firebase</p>
         <p>Supabase</p>
       </div>
-      <div class="flex flex-col bg-zinc-900/10 backdrop-blur-sm p-4 sm:p-5 rounded-[10px] border border-white/40 shadow-lg hover:shadow-2xl transition-all duration-300">
-        <h2 class="font-bold text-lg mb-2">Artificial Intelligence</h2>
+
+      <div class="glass-card">
+        <h2 class="card-title">Artificial Intelligence</h2>
         <p>LangChain</p>
         <p>LangSmith</p>
       </div>
-      <div class="flex flex-col bg-zinc-900/10 backdrop-blur-sm p-4 sm:p-5 rounded-[10px] border border-white/40 shadow-lg hover:shadow-2xl transition-all duration-300">
-        <h2 class="font-bold text-lg mb-2">DevOps</h2>
+
+      <div class="glass-card">
+        <h2 class="card-title">DevOps</h2>
         <p>Git</p>
         <p>GitHub</p>
         <p>Azure DevOps</p>
       </div>
     </div>
-
   </div>
+
   <app-projects></app-projects>
 </main>
