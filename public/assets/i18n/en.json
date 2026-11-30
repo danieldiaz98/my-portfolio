@@ -1,0 +1,36 @@
+{
+  "HERO": {
+    "GREETING": "Hi! I'm Daniel Díaz García",
+    "ROLE": "Software Engineer",
+    "BIO": "Computer Engineer from the University of Las Palmas de Gran Canaria with professional experience as a full-stack developer in the automotive sector. At Aplicaciones Informáticas Domingo Alonso I worked on migrating the SIMA DMS platform to the web, moving business logic from SQL stored procedures to C# with .NET, and integrating systems with ERPs and tax authorities across different countries."
+  },
+  "EXPERIENCE": {
+    "TITLE": "Experience",
+    "ASSOCIATE": "Associate Engineer at Aplicaciones Informáticas Domingo Alonso (08/2025 - 08/2026)",
+    "INTERN": "Intern Engineer at Aplicaciones Informáticas Domingo Alonso (06/2024 - 08/2024)",
+    "STATUS": "Open to new opportunities",
+    "DOWNLOAD_CV": "Download CV ↗"
+  },
+  "PERSONAL": {
+    "TITLE": "Personal Data",
+    "LOCATION": "Location: Las Palmas de Gran Canaria, Spain",
+    "EMAIL": "Email: danieldiaz.g98@gmail.com",
+    "COPY": "Copy",
+    "COPIED": "Copied ✓"
+  },
+  "SKILLS": {
+    "FRONTEND": "Frontend",
+    "BACKEND": "Backend",
+    "DATABASES": "Databases",
+    "AI": "Artificial Intelligence",
+    "DEVOPS": "DevOps",
+    "LANGUAGES": "Languages",
+    "FRAMEWORKS": "Frameworks",
+    "STYLES": "Styles",
+    "TESTING": "Testing"
+  },
+  "PROJECTS": {
+    "TITLE": "Projects",
+    "SUBTITLE": "A selection of my most remarkable projects as a developer."
+  }
+}

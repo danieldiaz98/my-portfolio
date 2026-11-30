@@ -3,7 +3,7 @@ import { Projects } from '../projects/projects';
 import { TranslatePipe, TranslateService } from '@ngx-translate/core';
 
 @Component({
-  imports: [Projects],
+  imports: [Projects, TranslatePipe],
   selector: 'app-home',
   styleUrl: './home.css',
   templateUrl: './home.html',
