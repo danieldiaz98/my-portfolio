@@ -1,0 +1,36 @@
+{
+  "HERO": {
+    "GREETING": "¡Hola! Soy Daniel Díaz García",
+    "ROLE": "Ingeniero de Software",
+    "BIO": "Ingeniero Informático por la Universidad de Las Palmas de Gran Canaria con experiencia profesional como desarrollador full-stack en el sector de la automoción. En Aplicaciones Informáticas Domingo Alonso trabajé en la migración de la plataforma SIMA DMS a la web, trasladando lógica de negocio de procedimientos almacenados en SQL a C# con .NET e integrando sistemas con ERPs y autoridades fiscales de distintos países."
+  },
+  "EXPERIENCE": {
+    "TITLE": "Experiencia",
+    "ASSOCIATE": "Associate Engineer en Aplicaciones Informáticas Domingo Alonso (08/2025 - 08/2026)",
+    "INTERN": "Ingeniero en Prácticas en Aplicaciones Informáticas Domingo Alonso (06/2024 - 08/2024)",
+    "STATUS": "Abierto a nuevas oportunidades",
+    "DOWNLOAD_CV": "Descargar CV ↗"
+  },
+  "PERSONAL": {
+    "TITLE": "Datos Personales",
+    "LOCATION": "Ubicación: Las Palmas de Gran Canaria, España",
+    "EMAIL": "Email: danieldiaz.g98@gmail.com",
+    "COPY": "Copiar",
+    "COPIED": "Copiado ✓"
+  },
+  "SKILLS": {
+    "FRONTEND": "Frontend",
+    "BACKEND": "Backend",
+    "DATABASES": "Bases de Datos",
+    "AI": "Inteligencia Artificial",
+    "DEVOPS": "DevOps",
+    "LANGUAGES": "Lenguajes",
+    "FRAMEWORKS": "Frameworks",
+    "STYLES": "Estilos",
+    "TESTING": "Testing"
+  },
+  "PROJECTS": {
+    "TITLE": "Proyectos",
+    "SUBTITLE": "Una selección de mis proyectos más destacados como desarrollador."
+  }
+}

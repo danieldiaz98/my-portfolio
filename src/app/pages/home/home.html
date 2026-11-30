@@ -15,7 +15,25 @@
       class="texture-img texture-img--cesar"
     />
   </div>
-
+  <div class="lang-switcher">
+    <button
+      type="button"
+      (click)="switchLanguage('en')"
+      [class.lang-btn--active]="currentLang === 'en'"
+      class="lang-btn"
+    >
+      EN
+    </button>
+    <span>/</span>
+    <button
+      type="button"
+      (click)="switchLanguage('es')"
+      [class.lang-btn--active]="currentLang === 'es'"
+      class="lang-btn"
+    >
+      ES
+    </button>
+  </div>
   <div class="home-container">
     <!-- Main container for image, role and social networks -->
     <div class="hero-section">

@@ -1,5 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { Projects } from '../projects/projects';
+import { TranslatePipe, TranslateService } from '@ngx-translate/core';
 
 @Component({
   imports: [Projects],
@@ -8,6 +9,13 @@ import { Projects } from '../projects/projects';
   templateUrl: './home.html',
 })
 export class Home {
+  private translate = inject(TranslateService)
+  currentLang: 'en' | 'es' = 'en';
+  switchLanguage(lang: 'en' | 'es'): void {
+    this.currentLang = lang;
+    this.translate.use(lang);
+  }
+
   readonly email = 'danieldiaz.g98@gmail.com';
   copied = false;
   private copyTimeoutId: ReturnType<typeof setTimeout> | null = null;
