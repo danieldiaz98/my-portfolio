@@ -108,3 +108,12 @@
 .cv-link {
   @apply underline hover:text-white transition-colors;
 }
+
+/* Fila de email y botón copiar */
+.email-row {
+  @apply flex flex-wrap items-center gap-2 mt-1;
+}
+
+.copy-email-btn {
+  @apply inline-flex items-center px-2 py-0.5 text-sm font-mono text-white bg-white/10 hover:bg-white/20 border border-white/25 rounded cursor-pointer transition-colors;
+}

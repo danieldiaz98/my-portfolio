@@ -80,7 +80,17 @@
       <div class="glass-card">
         <h2 class="card-title">Personal Data</h2>
         <p>Location: Las Palmas de Gran Canaria, Spain</p>
-        <p>Email: danieldiaz.g98@gmail.com</p>
+        <div class="email-row">
+          <span>Email: danieldiaz.g98&#64;gmail.com</span>
+          <button
+            type="button"
+            class="copy-email-btn"
+            (click)="copyEmail()"
+            [attr.aria-label]="copied ? 'Email copied to clipboard' : 'Copy email to clipboard'"
+          >
+            {{ copied ? 'Copied ✓' : 'Copy' }}
+          </button>
+        </div>
       </div>
     </div>
 
