@@ -31,6 +31,20 @@
   },
   "PROJECTS": {
     "TITLE": "Projects",
-    "SUBTITLE": "A selection of my most remarkable projects as a developer."
+    "SUBTITLE": "A selection of my most remarkable projects as a developer.",
+    "ITEMS": {
+      "PORTFOLIO": {
+        "DESCRIPTION": "A personal portfolio website to showcase my projects and skills."
+      },
+      "ECOFIRE": {
+        "DESCRIPTION": "REST API that calculates the forest fire risk index in the Canary Islands."
+      },
+      "WAVER": {
+        "DESCRIPTION": "Web and Android application for the surfing community: discover spots, check weather conditions, share photos, follow other users and trade gear in a marketplace."
+      },
+      "DELIYOU": {
+        "DESCRIPTION": "Android food-ordering app built in Kotlin: browse restaurants, explore menus, manage a shopping cart and save favourites."
+      }
+    }
   }
 }

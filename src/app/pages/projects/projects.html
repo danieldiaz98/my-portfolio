@@ -2,8 +2,8 @@
   <div class="projects-container">
     <!-- Cabecera de la sección -->
     <div class="projects-header">
-      <h2 class="projects-title">Projects</h2>
-      <p class="projects-subtitle">A selection of my most remarkable projects as a developer.</p>
+      <h2 class="projects-title">{{ 'PROJECTS.TITLE' | translate }}</h2>
+      <p class="projects-subtitle">{{ 'PROJECTS.SUBTITLE' | translate }}</p>
     </div>
 
     <!-- Grid de Proyectos -->
@@ -13,7 +13,7 @@
           <!-- Info del proyecto -->
           <div class="project-card__body">
             <h3 class="project-card__title">{{ project.title }}</h3>
-            <p class="project-card__description">{{ project.description }}</p>
+            <p class="project-card__description">{{ project.description | translate }}</p>
           </div>
 
           <!-- Tecnologías usadas -->

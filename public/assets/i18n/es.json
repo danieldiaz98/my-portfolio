@@ -31,6 +31,20 @@
   },
   "PROJECTS": {
     "TITLE": "Proyectos",
-    "SUBTITLE": "Una selección de mis proyectos más destacados como desarrollador."
+    "SUBTITLE": "Una selección de mis proyectos más destacados como desarrollador.",
+    "ITEMS": {
+      "PORTFOLIO": {
+        "DESCRIPTION": "Portfolio web personal para mostrar mis proyectos y habilidades."
+      },
+      "ECOFIRE": {
+        "DESCRIPTION": "API REST que calcula el índice de riesgo de incendio forestal en Canarias."
+      },
+      "WAVER": {
+        "DESCRIPTION": "Aplicación web y Android para la comunidad surfista: descubre spots, consulta condiciones meteorológicas, comparte fotos, sigue a otros usuarios e intercambia material en un marketplace."
+      },
+      "DELIYOU": {
+        "DESCRIPTION": "Aplicación Android de pedidos de comida desarrollada en Kotlin: explora restaurantes, consulta menús, gestiona un carrito de compra y guarda favoritos."
+      }
+    }
   }
 }
