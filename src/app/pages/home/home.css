@@ -15,7 +15,7 @@
 }
 
 .texture-blob--volcano {
-  @apply absolute bottom-1/2 left-1/4 opacity-20 overflow-hidden rounded-full;
+  @apply absolute bottom-1/2 xl:left-1/8 opacity-20 overflow-hidden rounded-full;
 }
 
 .texture-blob--cesar {
