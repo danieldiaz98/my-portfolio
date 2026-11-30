@@ -55,17 +55,14 @@
 
       <!-- Name and title -->
       <div class="hero-header">
-        <h1 class="hero-title">Hi! I'm Daniel Díaz García</h1>
-        <p class="hero-subtitle">Software Engineer</p>
+        <h1 class="hero-title">{{ 'HERO.GREETING' | translate }}</h1>
+        <p class="hero-subtitle">{{ 'HERO.ROLE' | translate }}</p>
       </div>
 
       <!-- Description card -->
       <div class="glass-card glass-card--bio">
         <p>
-          Computer Engineer from the University of Las Palmas de Gran Canaria with professional experience as a full-stack developer
-          in the automotive sector. At Aplicaciones Informáticas Domingo Alonso I worked on migrating the SIMA DMS platform to the web,
-          moving business logic from SQL stored procedures to C# with .NET, and integrating systems with ERPs and tax authorities
-          across different countries.
+          {{ 'HERO.BIO' | translate }}
         </p>
       </div>
     </div>
@@ -74,39 +71,39 @@
     <div class="bento-grid bento-grid--two-cols">
       <div class="glass-card glass-card--experience">
         <div>
-          <h2 class="card-title">Experience</h2>
+          <h2 class="card-title">{{ 'EXPERIENCE.TITLE' | translate }}</h2>
           <p class="experience-item experience-item--spaced">
-            Associate Engineer at Aplicaciones Informáticas Domingo Alonso (08/2025 - 08/2026)
+            {{ 'EXPERIENCE.ASSOCIATE' | translate }}
           </p>
           <p class="experience-item">
-            Intern Engineer at Aplicaciones Informáticas Domingo Alonso (06/2024 - 08/2024)
+            {{ 'EXPERIENCE.INTERN' | translate }}
           </p>
         </div>
 
         <div class="card-footer">
-          <span>Open to new opportunities</span>
+          <span>{{ 'EXPERIENCE.STATUS' | translate }}</span>
           <a
             href="/assets/CV_DanielDiaz.pdf"
             download
             class="cv-link"
           >
-            Download CV ↗
+            {{ 'EXPERIENCE.DOWNLOAD_CV' | translate }}
           </a>
         </div>
       </div>
 
       <div class="glass-card">
-        <h2 class="card-title">Personal Data</h2>
-        <p>Location: Las Palmas de Gran Canaria, Spain</p>
+        <h2 class="card-title">{{ 'PERSONAL.TITLE' | translate }}</h2>
+        <p>{{ 'PERSONAL.LOCATION' | translate }}</p>
         <div class="email-row">
-          <span>Email: danieldiaz.g98&#64;gmail.com</span>
+          <span>{{ 'PERSONAL.EMAIL' | translate }}</span>
           <button
             type="button"
             class="copy-email-btn"
             (click)="copyEmail()"
-            [attr.aria-label]="copied ? 'Email copied to clipboard' : 'Copy email to clipboard'"
+            [attr.aria-label]="(copied ? 'PERSONAL.COPIED' : 'PERSONAL.COPY') | translate"
           >
-            {{ copied ? 'Copied ✓' : 'Copy' }}
+            {{ (copied ? 'PERSONAL.COPIED' : 'PERSONAL.COPY') | translate }}
           </button>
         </div>
       </div>
@@ -115,24 +112,24 @@
     <!-- Skills Container 1 -->
     <div class="bento-grid bento-grid--two-cols">
       <div class="glass-card">
-        <h2 class="card-title">Frontend</h2>
-        <p>Languages: HTML, CSS, Typescript, Javascript</p>
-        <p>Frameworks: Angular, React</p>
-        <p>Styles: Tailwind CSS, Bootstrap</p>
+        <h2 class="card-title">{{ 'SKILLS.FRONTEND' | translate }}</h2>
+        <p>{{ 'SKILLS.LANGUAGES' | translate }}: HTML, CSS, Typescript, Javascript</p>
+        <p>{{ 'SKILLS.FRAMEWORKS' | translate }}: Angular, React</p>
+        <p>{{ 'SKILLS.STYLES' | translate }}: Tailwind CSS, Bootstrap</p>
       </div>
 
       <div class="glass-card">
-        <h2 class="card-title">Backend</h2>
-        <p>Languages: C#, Java, Python</p>
-        <p>Frameworks: .NET, ASP .NET Core, Entity Framework Core, FastAPI</p>
-        <p>Testing: NUnit, xUnit, NSubstitute</p>
+        <h2 class="card-title">{{ 'SKILLS.BACKEND' | translate }}</h2>
+        <p>{{ 'SKILLS.LANGUAGES' | translate }}: C#, Java, Python</p>
+        <p>{{ 'SKILLS.FRAMEWORKS' | translate }}: .NET, ASP .NET Core, Entity Framework Core, FastAPI</p>
+        <p>{{ 'SKILLS.TESTING' | translate }}: NUnit, xUnit, NSubstitute</p>
       </div>
     </div>
 
     <!-- Skills Container 2 -->
     <div class="bento-grid bento-grid--three-cols">
       <div class="glass-card">
-        <h2 class="card-title">Databases</h2>
+        <h2 class="card-title">{{ 'SKILLS.DATABASES' | translate }}</h2>
         <p>SQL Server</p>
         <p>PostgreSQL</p>
         <p>Firebase</p>
@@ -140,13 +137,13 @@
       </div>
 
       <div class="glass-card">
-        <h2 class="card-title">Artificial Intelligence</h2>
+        <h2 class="card-title">{{ 'SKILLS.AI' | translate }}</h2>
         <p>LangChain</p>
         <p>LangSmith</p>
       </div>
 
       <div class="glass-card">
-        <h2 class="card-title">DevOps</h2>
+        <h2 class="card-title">{{ 'SKILLS.DEVOPS' | translate }}</h2>
         <p>Git</p>
         <p>GitHub</p>
         <p>Azure DevOps</p>
