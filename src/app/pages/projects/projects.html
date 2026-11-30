@@ -1,48 +1,53 @@
-<section id="projects" class="scroll-mt-20 mt-8 sm:mt-10 text-[#e6d5c3] py-8 px-4 sm:py-12 flex flex-col items-center">
-  
-  <div class="w-full max-w-4xl space-y-6 sm:space-y-8">
-    
+<section id="projects" class="projects-section">
+  <div class="projects-container">
     <!-- Cabecera de la sección -->
-    <div class="text-center space-y-2">
-      <h2 class="text-xl sm:text-2xl font-semibold tracking-wide">Projects</h2>
-      <p class="text-sm text-[#b39e88]">A selection of my most remarkable projects as a developer.</p>
+    <div class="projects-header">
+      <h2 class="projects-title">Projects</h2>
+      <p class="projects-subtitle">A selection of my most remarkable projects as a developer.</p>
     </div>
 
     <!-- Grid de Proyectos -->
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+    <div class="projects-grid">
       @for (project of projects; track project.title) {
-        <div class="bg-zinc-900/10 backdrop-blur-sm p-4 sm:p-5 rounded-[10px] w-full mt-4 text-left border border-white/40 shadow-lg hover:shadow-2xl hover:shadow-white/20 transition-all duration-300">
-          
+        <div class="project-card">
           <!-- Info del proyecto -->
-          <div class="space-y-2">
-            <h2 class="text-lg font-medium text-white">{{ project.title }}</h2>
-            <p class="text-xs md:text-sm text-[#d4c4b2] leading-relaxed">{{ project.description }}</p>
+          <div class="project-card__body">
+            <h3 class="project-card__title">{{ project.title }}</h3>
+            <p class="project-card__description">{{ project.description }}</p>
           </div>
 
           <!-- Tecnologías usadas -->
-          <div class="flex flex-wrap gap-2">
+          <div class="project-card__techs">
             @for (tech of project.technologies; track tech) {
-              <span class="text-[10px] bg-[#1a1716] text-[#b39e88] px-2.5 py-1 rounded-full border border-[#3d332d]">
+              <span class="project-tech-badge">
                 {{ tech }}
               </span>
             }
           </div>
 
           <!-- Enlaces -->
-          <div class="flex items-center space-x-4 pt-2 border-t border-[#3d332d]/50">
-            <a [href]="project.githubUrl" target="_blank" class="text-xs text-[#b39e88] hover:text-white transition-colors flex items-center gap-1" rel="noopener noreferrer">
+          <div class="project-card__footer">
+            <a
+              [href]="project.githubUrl"
+              target="_blank"
+              class="project-link"
+              rel="noopener noreferrer"
+            >
               <span>GitHub ↗</span>
             </a>
             @if (project.liveDemoUrl) {
-              <a [href]="project.liveDemoUrl" target="_blank" class="text-xs text-[#b39e88] hover:text-white transition-colors flex items-center gap-1" rel="noopener noreferrer">
+              <a
+                [href]="project.liveDemoUrl"
+                target="_blank"
+                class="project-link"
+                rel="noopener noreferrer"
+              >
                 <span>Live Demo ↗</span>
               </a>
             }
           </div>
-
         </div>
       }
     </div>
-
   </div>
 </section>
