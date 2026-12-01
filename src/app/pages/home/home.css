@@ -52,7 +52,7 @@
 }
 
 .profile-avatar {
-  @apply relative z-10 w-100 h-100  rounded-[10px] object-cover;
+  @apply relative z-10 w-32 h-32 sm:w-32 sm:h-32 md:w-100 md:h-100 rounded-[10px] object-cover;
 }
 
 .hero-header {
