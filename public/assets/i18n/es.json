@@ -1,7 +1,13 @@
 {
+  "NAV": {
+    "HOME": "Inicio",
+    "ABOUT": "Sobre mí",
+    "PROJECTS": "Proyectos"
+  },
   "HERO": {
     "GREETING": "¡Hola! Soy Daniel Díaz García",
     "ROLE": "Ingeniero de Software",
+    "LOCATION": "Las Palmas de Gran Canaria · España",
     "BIO": "Ingeniero Informático por la Universidad de Las Palmas de Gran Canaria con experiencia profesional como desarrollador full-stack en el sector de la automoción. En Aplicaciones Informáticas Domingo Alonso trabajé en la migración de la plataforma SIMA DMS a la web, trasladando lógica de negocio de procedimientos almacenados en SQL a C# con .NET e integrando sistemas con ERPs y autoridades fiscales de distintos países."
   },
   "EXPERIENCE": {
@@ -30,6 +36,7 @@
     "TESTING": "Testing"
   },
   "PROJECTS": {
+    "EYEBROW": "Trabajo seleccionado",
     "TITLE": "Proyectos",
     "SUBTITLE": "Una selección de mis proyectos más destacados como desarrollador.",
     "ITEMS": {
@@ -45,6 +52,61 @@
       "DELIYOU": {
         "DESCRIPTION": "Aplicación Android de pedidos de comida desarrollada en Kotlin: explora restaurantes, consulta menús, gestiona un carrito de compra y guarda favoritos."
       }
+    }
+  },
+  "ABOUT": {
+    "EYEBROW": "Sobre mí",
+    "TITLE": "Construyo software con la calma de un volcán y la claridad del Atlántico.",
+    "INTRO": "Soy Daniel, ingeniero de software desde Las Palmas de Gran Canaria. Me gusta convertir problemas complejos en experiencias simples y bien cuidadas: desde los modelos de datos y las APIs hasta el último píxel de una interfaz.",
+    "BODY": "Mi camino une el desarrollo full-stack en el sector de la automoción con un interés creciente por la arquitectura frontend y la IA. Disfruto en equipos donde importan el oficio, la curiosidad y el código limpio.",
+    "LOCATION": "Las Palmas de Gran Canaria · España",
+    "STATUS": "Abierto a nuevas oportunidades",
+    "PORTRAIT_ALT": "Retrato de Daniel Díaz García",
+    "PORTRAIT_CAPTION": "Daniel Díaz García",
+    "PORTRAIT_SUBCAPTION": "Ingeniero de Software · Islas Canarias",
+    "INTERESTS": {
+      "EYEBROW": "Más allá del código",
+      "TITLE": "Intereses y pasiones",
+      "ITEMS": {
+        "OCEAN": "Surf y océano",
+        "VOLCANO": "Paisajes volcánicos",
+        "ART": "Arte y diseño visual",
+        "OPEN_SOURCE": "Open source",
+        "PHOTOGRAPHY": "Fotografía",
+        "TRAVEL": "Viajes sin prisa",
+        "READING": "Lectura",
+        "MUSIC": "Música en directo"
+      }
+    },
+    "PHILOSOPHY": {
+      "EYEBROW": "Filosofía",
+      "QUOTE": "El buen software, como la arquitectura de Manrique, debería sentirse inevitable: la tecnología desaparece y solo queda la experiencia.",
+      "BODY": "Intento diseñar y programar como la isla construye sus paisajes: con intención, paciencia y respeto por lo que ya existe. Menos ruido, más claridad; menos capas, más oficio.",
+      "SIGNATURE": "Inspirado por César Manrique"
+    },
+    "STACK": {
+      "EYEBROW": "Caja de herramientas",
+      "TITLE": "Stack y foco",
+      "CURRENTLY": "Actualmente",
+      "GROUPS": {
+        "FRONTEND": "Frontend",
+        "BACKEND": "Backend",
+        "DATA": "Datos"
+      },
+      "CURRENTLY_ITEMS": {
+        "BUILDING": "Construyendo productos full-stack con Angular y .NET",
+        "LEARNING": "Explorando agentes de IA con LangChain",
+        "LOOKING": "Buscando nuevos retos"
+      }
+    },
+    "CONTACT": {
+      "EYEBROW": "Hablemos",
+      "TITLE": "Construyamos algo",
+      "BODY": "¿Tienes un proyecto, una idea o simplemente quieres hablar de software y océano? Mi bandeja de entrada está abierta.",
+      "GITHUB": "GitHub",
+      "LINKEDIN": "LinkedIn",
+      "EMAIL": "Email",
+      "CV": "Descargar CV"
     }
   }
 }

@@ -1,7 +1,13 @@
 {
+  "NAV": {
+    "HOME": "Home",
+    "ABOUT": "About",
+    "PROJECTS": "Projects"
+  },
   "HERO": {
     "GREETING": "Hi! I'm Daniel Díaz García",
     "ROLE": "Software Engineer",
+    "LOCATION": "Las Palmas de Gran Canaria · Spain",
     "BIO": "Computer Engineer from the University of Las Palmas de Gran Canaria with professional experience as a full-stack developer in the automotive sector. At Aplicaciones Informáticas Domingo Alonso I worked on migrating the SIMA DMS platform to the web, moving business logic from SQL stored procedures to C# with .NET, and integrating systems with ERPs and tax authorities across different countries."
   },
   "EXPERIENCE": {
@@ -30,6 +36,7 @@
     "TESTING": "Testing"
   },
   "PROJECTS": {
+    "EYEBROW": "Selected work",
     "TITLE": "Projects",
     "SUBTITLE": "A selection of my most remarkable projects as a developer.",
     "ITEMS": {
@@ -45,6 +52,61 @@
       "DELIYOU": {
         "DESCRIPTION": "Android food-ordering app built in Kotlin: browse restaurants, explore menus, manage a shopping cart and save favourites."
       }
+    }
+  },
+  "ABOUT": {
+    "EYEBROW": "About me",
+    "TITLE": "I build software with the calm of a volcano and the clarity of the Atlantic.",
+    "INTRO": "I'm Daniel, a software engineer from Las Palmas de Gran Canaria. I like turning complex problems into simple, well-crafted experiences: from data models and APIs to the last pixel of an interface.",
+    "BODY": "My path combines full-stack development in the automotive sector with a growing focus on frontend architecture and AI. I work best in teams where craft, curiosity and clean code matter.",
+    "LOCATION": "Las Palmas de Gran Canaria · Spain",
+    "STATUS": "Open to new opportunities",
+    "PORTRAIT_ALT": "Portrait of Daniel Díaz García",
+    "PORTRAIT_CAPTION": "Daniel Díaz García",
+    "PORTRAIT_SUBCAPTION": "Software Engineer · Canary Islands",
+    "INTERESTS": {
+      "EYEBROW": "Beyond the code",
+      "TITLE": "Interests & passions",
+      "ITEMS": {
+        "OCEAN": "Surf & ocean",
+        "VOLCANO": "Volcanic landscapes",
+        "ART": "Art & visual design",
+        "OPEN_SOURCE": "Open source",
+        "PHOTOGRAPHY": "Photography",
+        "TRAVEL": "Slow travel",
+        "READING": "Reading",
+        "MUSIC": "Music & live shows"
+      }
+    },
+    "PHILOSOPHY": {
+      "EYEBROW": "Philosophy",
+      "QUOTE": "Good software, like Manrique's architecture, should feel inevitable: the technology disappears and only the experience remains.",
+      "BODY": "I try to design and code the way the island builds its landscapes: with intention, patience and respect for what is already there. Less noise, more clarity; fewer layers, more craft.",
+      "SIGNATURE": "Inspired by César Manrique"
+    },
+    "STACK": {
+      "EYEBROW": "Toolbox",
+      "TITLE": "Stack & focus",
+      "CURRENTLY": "Currently",
+      "GROUPS": {
+        "FRONTEND": "Frontend",
+        "BACKEND": "Backend",
+        "DATA": "Data"
+      },
+      "CURRENTLY_ITEMS": {
+        "BUILDING": "Building full-stack products with Angular & .NET",
+        "LEARNING": "Exploring AI agents with LangChain",
+        "LOOKING": "Looking for new challenges"
+      }
+    },
+    "CONTACT": {
+      "EYEBROW": "Say hello",
+      "TITLE": "Let's build something",
+      "BODY": "Have a project, an idea or simply want to talk about software and the ocean? My inbox is open.",
+      "GITHUB": "GitHub",
+      "LINKEDIN": "LinkedIn",
+      "EMAIL": "Email",
+      "CV": "Download CV"
     }
   }
 }
