@@ -1,0 +1,129 @@
+<main
+  class="relative isolate min-h-screen w-full overflow-hidden px-4 pb-4 pt-20 sm:px-6 sm:pb-6 sm:pt-24"
+>
+  <div class="texture-blob texture-blob--volcano" aria-hidden="true">
+    <img
+      src="/assets/volcano_texture2.png"
+      alt=""
+      class="texture-img texture-img--volcano"
+      loading="lazy"
+    />
+  </div>
+
+  <div class="texture-blob texture-blob--cesar" aria-hidden="true">
+    <img src="/assets/cesar.jpg" alt="" class="texture-img texture-img--cesar" loading="lazy" />
+  </div>
+
+  <div class="relative z-10 mx-auto max-w-5xl space-y-4 sm:space-y-5 2xl:max-w-6xl">
+    <section class="relative flex flex-col items-center text-center" aria-labelledby="hero-title">
+      <div class="diablo-decor" aria-hidden="true">
+        <img src="/assets/diablo.jpg" alt="" class="diablo-decor__img" loading="lazy" />
+        <div class="diablo-decor__vignette"></div>
+      </div>
+
+      <div class="hero-avatar-frame">
+        <img
+          class="profile-avatar"
+          src="/assets/itsme.jpeg"
+          alt="Daniel Díaz García"
+          loading="eager"
+        />
+      </div>
+
+      <div class="relative z-10 space-y-1 p-4 sm:p-5">
+        <p class="bento-eyebrow">{{ 'HERO.ROLE' | translate }}</p>
+        <h1 id="hero-title" class="hero-title">{{ 'HERO.GREETING' | translate }}</h1>
+        <p class="hero-subtitle">{{ 'HERO.LOCATION' | translate }}</p>
+      </div>
+
+      <app-bento-card extraClass="mx-auto mt-4 w-full max-w-3xl items-start text-left">
+        <p class="bento-text">{{ 'HERO.BIO' | translate }}</p>
+      </app-bento-card>
+    </section>
+
+    <div class="bento-grid md:grid-cols-2">
+      <app-bento-card extraClass="justify-between">
+        <div>
+          <app-section-heading titleKey="EXPERIENCE.TITLE" />
+
+          <div class="mt-4 space-y-4 border-l border-white/10 pl-4">
+            @for (item of experience; track item.descriptionKey) {
+              <p class="experience-item">
+                <span
+                  class="experience-dot"
+                  [style.background-color]="item.dotColor"
+                  aria-hidden="true"
+                ></span>
+                {{ item.descriptionKey | translate }}
+              </p>
+            }
+          </div>
+        </div>
+
+        <div class="card-footer">
+          <app-status-badge labelKey="EXPERIENCE.STATUS" />
+          <a [href]="cvPath" download class="cv-link">
+            {{ 'EXPERIENCE.DOWNLOAD_CV' | translate }}
+          </a>
+        </div>
+      </app-bento-card>
+
+      <app-bento-card>
+        <app-section-heading titleKey="PERSONAL.TITLE" />
+        <p class="bento-text mt-4">{{ 'PERSONAL.LOCATION' | translate }}</p>
+        <div class="email-row">
+          <span class="chip">{{ 'PERSONAL.EMAIL_LABEL' | translate }}: {{ email }}</span>
+          <button
+            type="button"
+            class="card-action"
+            (click)="copyEmail()"
+            [attr.aria-label]="(copied() ? 'PERSONAL.COPIED' : 'PERSONAL.COPY') | translate"
+          >
+            {{ (copied() ? 'PERSONAL.COPIED' : 'PERSONAL.COPY') | translate }}
+          </button>
+        </div>
+      </app-bento-card>
+    </div>
+
+    <div class="bento-grid md:grid-cols-2">
+      @for (group of skillGroups; track group.titleKey) {
+        <app-bento-card>
+          <app-section-heading [titleKey]="group.titleKey" />
+
+          @if (group.lines) {
+            <div class="mt-4 space-y-2">
+              @for (line of group.lines; track line.labelKey) {
+                <p class="bento-text">
+                  <span class="text-cal-50">{{ line.labelKey | translate }}:</span>
+                  {{ line.items.join(', ') }}
+                </p>
+              }
+            </div>
+          }
+
+          @if (group.chips) {
+            <div class="mt-4 flex flex-wrap gap-2">
+              @for (chip of group.chips; track chip) {
+                <span class="chip">{{ chip }}</span>
+              }
+            </div>
+          }
+        </app-bento-card>
+      }
+    </div>
+
+    <a routerLink="/about" class="block">
+      <app-bento-card extraClass="items-start gap-1">
+        <p class="bento-eyebrow">{{ 'HOME.CTA.EYEBROW' | translate }}</p>
+        <h2 class="bento-title mt-1">{{ 'HOME.CTA.TITLE' | translate }}</h2>
+        <p class="bento-text mt-1">{{ 'HOME.CTA.BODY' | translate }}</p>
+        <span class="mt-2 inline-flex items-center gap-1 text-sm text-ochre-300">
+          {{ 'HOME.CTA.ACTION' | translate }}
+          <span aria-hidden="true">→</span>
+        </span>
+      </app-bento-card>
+    </a>
+  </div>
+
+  <app-projects></app-projects>
+</main>

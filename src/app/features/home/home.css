@@ -74,11 +74,3 @@
 .experience-dot {
   @apply mt-2 h-1.5 w-1.5 shrink-0 rounded-full;
 }
-
-.experience-dot--terracotta {
-  background-color: var(--color-terracotta-400);
-}
-
-.experience-dot--ochre {
-  background-color: var(--color-ochre-300);
-}
