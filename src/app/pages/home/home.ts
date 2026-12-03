@@ -1,6 +1,6 @@
-import { Component, inject } from '@angular/core';
+import { Component, OnDestroy } from '@angular/core';
+import { TranslatePipe } from '@ngx-translate/core';
 import { Projects } from '../projects/projects';
-import { TranslatePipe, TranslateService } from '@ngx-translate/core';
 
 @Component({
   imports: [Projects, TranslatePipe],
@@ -8,14 +8,7 @@ import { TranslatePipe, TranslateService } from '@ngx-translate/core';
   styleUrl: './home.css',
   templateUrl: './home.html',
 })
-export class Home {
-  private translate = inject(TranslateService)
-  currentLang: 'en' | 'es' = 'en';
-  switchLanguage(lang: 'en' | 'es'): void {
-    this.currentLang = lang;
-    this.translate.use(lang);
-  }
-
+export class Home implements OnDestroy {
   readonly email = 'danieldiaz.g98@gmail.com';
   copied = false;
   private copyTimeoutId: ReturnType<typeof setTimeout> | null = null;
@@ -26,6 +19,12 @@ export class Home {
       this.setCopiedState();
     } catch {
       this.fallbackCopyEmail();
+    }
+  }
+
+  ngOnDestroy(): void {
+    if (this.copyTimeoutId) {
+      clearTimeout(this.copyTimeoutId);
     }
   }
 

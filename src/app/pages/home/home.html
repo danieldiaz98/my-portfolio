@@ -1,135 +1,172 @@
-<main class="home-main">
-  <!-- Segunda mancha con textura -->
-  <div class="texture-blob texture-blob--volcano">
+<main
+  class="relative isolate min-h-screen w-full overflow-hidden px-4 pb-4 pt-20 sm:px-6 sm:pb-6 sm:pt-24"
+>
+  <div class="texture-blob texture-blob--volcano" aria-hidden="true">
     <img
       src="/assets/volcano_texture2.png"
-      alt="Lava Texture"
+      alt=""
       class="texture-img texture-img--volcano"
+      loading="lazy"
     />
   </div>
 
-  <div class="texture-blob texture-blob--cesar">
-    <img
-      src="/assets/cesar.jpg"
-      alt="Lava Texture"
-      class="texture-img texture-img--cesar"
-    />
+  <div class="texture-blob texture-blob--cesar" aria-hidden="true">
+    <img src="/assets/cesar.jpg" alt="" class="texture-img texture-img--cesar" loading="lazy" />
   </div>
 
-  <div class="home-container">
-    <!-- Main container for image, role and social networks -->
-    <div class="hero-section">
-      <!-- Imagen decorativa a la derecha en todas las resoluciones -->
-      <div class="diablo-decor">
-        <img
-          src="/assets/diablo.jpg"
-          alt="Diablo"
-          class="diablo-decor__img"
-        />
+  <div class="relative z-10 mx-auto max-w-5xl space-y-4 sm:space-y-5 2xl:max-w-6xl">
+    <section class="relative flex flex-col items-center text-center" aria-labelledby="hero-title">
+      <div class="diablo-decor" aria-hidden="true">
+        <img src="/assets/diablo.jpg" alt="" class="diablo-decor__img" loading="lazy" />
         <div class="diablo-decor__vignette"></div>
       </div>
 
-      <img
-        class="profile-avatar"
-        src="/assets/itsme.jpeg"
-        alt="This is me"
-      />
-
-      <!-- Name and title -->
-      <div class="hero-header">
-        <h1 class="hero-title">{{ 'HERO.GREETING' | translate }}</h1>
-        <p class="hero-subtitle">{{ 'HERO.ROLE' | translate }}</p>
+      <div class="hero-avatar-frame">
+        <img class="profile-avatar" src="/assets/itsme.jpeg" alt="Daniel Díaz García" />
       </div>
 
-      <!-- Description card -->
-      <div class="glass-card glass-card--bio">
-        <p>
-          {{ 'HERO.BIO' | translate }}
-        </p>
+      <div class="relative z-10 space-y-1 p-4 sm:p-5">
+        <p class="bento-eyebrow">{{ 'HERO.ROLE' | translate }}</p>
+        <h1 id="hero-title" class="hero-title">{{ 'HERO.GREETING' | translate }}</h1>
+        <p class="hero-subtitle">{{ 'HERO.LOCATION' | translate }}</p>
       </div>
-    </div>
 
-    <!-- Container for experience and personal data -->
-    <div class="bento-grid bento-grid--two-cols">
-      <div class="glass-card glass-card--experience">
+      <div class="bento-card bento-card--interactive mx-auto mt-4 w-full max-w-3xl text-left">
+        <p class="bento-text">{{ 'HERO.BIO' | translate }}</p>
+      </div>
+    </section>
+
+    <div class="bento-grid md:grid-cols-2">
+      <article class="bento-card bento-card--interactive justify-between">
         <div>
-          <h2 class="card-title">{{ 'EXPERIENCE.TITLE' | translate }}</h2>
-          <p class="experience-item experience-item--spaced">
-            {{ 'EXPERIENCE.ASSOCIATE' | translate }}
-          </p>
-          <p class="experience-item">
-            {{ 'EXPERIENCE.INTERN' | translate }}
-          </p>
+          <div class="card-heading">
+            <span class="card-heading__rule" aria-hidden="true"></span>
+            <h2 class="bento-eyebrow">{{ 'EXPERIENCE.TITLE' | translate }}</h2>
+          </div>
+
+          <div class="mt-4 space-y-4 border-l border-white/10 pl-4">
+            <p class="experience-item">
+              <span class="experience-dot experience-dot--terracotta" aria-hidden="true"></span>
+              {{ 'EXPERIENCE.ASSOCIATE' | translate }}
+            </p>
+            <p class="experience-item">
+              <span class="experience-dot experience-dot--ochre" aria-hidden="true"></span>
+              {{ 'EXPERIENCE.INTERN' | translate }}
+            </p>
+          </div>
         </div>
 
         <div class="card-footer">
-          <span>{{ 'EXPERIENCE.STATUS' | translate }}</span>
-          <a
-            href="/assets/CV_DanielDiaz.pdf"
-            download
-            class="cv-link"
-          >
+          <span class="inline-flex items-center gap-2 text-sm text-cal-100/80">
+            <span class="status-dot" aria-hidden="true"></span>
+            {{ 'EXPERIENCE.STATUS' | translate }}
+          </span>
+          <a href="/assets/CV_DanielDiaz.pdf" download class="cv-link">
             {{ 'EXPERIENCE.DOWNLOAD_CV' | translate }}
           </a>
         </div>
-      </div>
+      </article>
 
-      <div class="glass-card">
-        <h2 class="card-title">{{ 'PERSONAL.TITLE' | translate }}</h2>
-        <p>{{ 'PERSONAL.LOCATION' | translate }}</p>
+      <article class="bento-card bento-card--interactive">
+        <div class="card-heading">
+          <span class="card-heading__rule" aria-hidden="true"></span>
+          <h2 class="bento-eyebrow">{{ 'PERSONAL.TITLE' | translate }}</h2>
+        </div>
+        <p class="bento-text mt-4">{{ 'PERSONAL.LOCATION' | translate }}</p>
         <div class="email-row">
-          <span>{{ 'PERSONAL.EMAIL' | translate }}</span>
+          <span class="chip">{{ 'PERSONAL.EMAIL' | translate }}</span>
           <button
             type="button"
-            class="copy-email-btn"
+            class="card-action"
             (click)="copyEmail()"
             [attr.aria-label]="(copied ? 'PERSONAL.COPIED' : 'PERSONAL.COPY') | translate"
           >
             {{ (copied ? 'PERSONAL.COPIED' : 'PERSONAL.COPY') | translate }}
           </button>
         </div>
-      </div>
+      </article>
     </div>
 
-    <!-- Skills Container 1 -->
-    <div class="bento-grid bento-grid--two-cols">
-      <div class="glass-card">
-        <h2 class="card-title">{{ 'SKILLS.FRONTEND' | translate }}</h2>
-        <p>{{ 'SKILLS.LANGUAGES' | translate }}: HTML, CSS, Typescript, Javascript</p>
-        <p>{{ 'SKILLS.FRAMEWORKS' | translate }}: Angular, React</p>
-        <p>{{ 'SKILLS.STYLES' | translate }}: Tailwind CSS, Bootstrap</p>
-      </div>
+    <div class="bento-grid md:grid-cols-2">
+      <article class="bento-card bento-card--interactive">
+        <div class="card-heading">
+          <span class="card-heading__rule" aria-hidden="true"></span>
+          <h2 class="bento-eyebrow">{{ 'SKILLS.FRONTEND' | translate }}</h2>
+        </div>
+        <div class="mt-4 space-y-2">
+          <p class="bento-text">
+            <span class="text-cal-50">{{ 'SKILLS.LANGUAGES' | translate }}:</span>
+            HTML, CSS, TypeScript, JavaScript
+          </p>
+          <p class="bento-text">
+            <span class="text-cal-50">{{ 'SKILLS.FRAMEWORKS' | translate }}:</span>
+            Angular, React
+          </p>
+          <p class="bento-text">
+            <span class="text-cal-50">{{ 'SKILLS.STYLES' | translate }}:</span>
+            Tailwind CSS, Bootstrap
+          </p>
+        </div>
+      </article>
 
-      <div class="glass-card">
-        <h2 class="card-title">{{ 'SKILLS.BACKEND' | translate }}</h2>
-        <p>{{ 'SKILLS.LANGUAGES' | translate }}: C#, Java, Python</p>
-        <p>{{ 'SKILLS.FRAMEWORKS' | translate }}: .NET, ASP .NET Core, Entity Framework Core, FastAPI</p>
-        <p>{{ 'SKILLS.TESTING' | translate }}: NUnit, xUnit, NSubstitute</p>
-      </div>
+      <article class="bento-card bento-card--interactive">
+        <div class="card-heading">
+          <span class="card-heading__rule" aria-hidden="true"></span>
+          <h2 class="bento-eyebrow">{{ 'SKILLS.BACKEND' | translate }}</h2>
+        </div>
+        <div class="mt-4 space-y-2">
+          <p class="bento-text">
+            <span class="text-cal-50">{{ 'SKILLS.LANGUAGES' | translate }}:</span>
+            C#, Java, Python
+          </p>
+          <p class="bento-text">
+            <span class="text-cal-50">{{ 'SKILLS.FRAMEWORKS' | translate }}:</span>
+            .NET, ASP.NET Core, Entity Framework Core, FastAPI
+          </p>
+          <p class="bento-text">
+            <span class="text-cal-50">{{ 'SKILLS.TESTING' | translate }}:</span>
+            NUnit, xUnit, NSubstitute
+          </p>
+        </div>
+      </article>
     </div>
 
-    <!-- Skills Container 2 -->
-    <div class="bento-grid bento-grid--three-cols">
-      <div class="glass-card">
-        <h2 class="card-title">{{ 'SKILLS.DATABASES' | translate }}</h2>
-        <p>SQL Server</p>
-        <p>PostgreSQL</p>
-        <p>Firebase</p>
-        <p>Supabase</p>
-      </div>
+    <div class="bento-grid md:grid-cols-3">
+      <article class="bento-card bento-card--interactive">
+        <div class="card-heading">
+          <span class="card-heading__rule" aria-hidden="true"></span>
+          <h2 class="bento-eyebrow">{{ 'SKILLS.DATABASES' | translate }}</h2>
+        </div>
+        <div class="mt-4 flex flex-wrap gap-2">
+          <span class="chip">SQL Server</span>
+          <span class="chip">PostgreSQL</span>
+          <span class="chip">Firebase</span>
+          <span class="chip">Supabase</span>
+        </div>
+      </article>
 
-      <div class="glass-card">
-        <h2 class="card-title">{{ 'SKILLS.AI' | translate }}</h2>
-        <p>LangChain</p>
-        <p>LangSmith</p>
-      </div>
+      <article class="bento-card bento-card--interactive">
+        <div class="card-heading">
+          <span class="card-heading__rule" aria-hidden="true"></span>
+          <h2 class="bento-eyebrow">{{ 'SKILLS.AI' | translate }}</h2>
+        </div>
+        <div class="mt-4 flex flex-wrap gap-2">
+          <span class="chip">LangChain</span>
+          <span class="chip">LangSmith</span>
+        </div>
+      </article>
 
-      <div class="glass-card">
-        <h2 class="card-title">{{ 'SKILLS.DEVOPS' | translate }}</h2>
-        <p>Git</p>
-        <p>GitHub</p>
-        <p>Azure DevOps</p>
-      </div>
+      <article class="bento-card bento-card--interactive">
+        <div class="card-heading">
+          <span class="card-heading__rule" aria-hidden="true"></span>
+          <h2 class="bento-eyebrow">{{ 'SKILLS.DEVOPS' | translate }}</h2>
+        </div>
+        <div class="mt-4 flex flex-wrap gap-2">
+          <span class="chip">Git</span>
+          <span class="chip">GitHub</span>
+          <span class="chip">Azure DevOps</span>
+        </div>
+      </article>
     </div>
   </div>
 
