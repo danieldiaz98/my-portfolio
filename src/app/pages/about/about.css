@@ -1,0 +1,83 @@
+@reference "tailwindcss";
+
+:host {
+  display: block;
+}
+
+.about-main {
+  @apply relative isolate min-h-screen w-full overflow-hidden px-4 pb-8 pt-20 sm:px-6 sm:pb-12 sm:pt-24;
+}
+
+.about-container {
+  @apply relative z-10 mx-auto max-w-5xl 2xl:max-w-6xl;
+}
+
+.about-texture {
+  @apply pointer-events-none absolute -left-24 top-24 h-[420px] w-[300px] opacity-10 sm:h-[560px] sm:w-[400px];
+}
+
+.about-texture__img {
+  @apply h-full w-full object-cover [mask-image:radial-gradient(circle,_black_35%,_transparent_75%)];
+}
+
+.about-hero-title {
+  @apply mt-3 text-balance text-2xl font-bold tracking-tight sm:text-3xl lg:text-4xl;
+  color: var(--color-cal-50);
+}
+
+.about-hero-body {
+  @apply mt-4 max-w-2xl space-y-3 text-sm leading-relaxed text-white/80 sm:text-base;
+}
+
+/* Retrato */
+.portrait-frame {
+  @apply relative flex-1 overflow-hidden rounded-xl;
+}
+
+.portrait-img {
+  @apply h-full min-h-[320px] w-full object-cover object-[50%_28%] transition-transform duration-500 group-hover:scale-[1.03];
+}
+
+.portrait-overlay {
+  @apply pointer-events-none absolute inset-0;
+  background-image: linear-gradient(
+    to top,
+    rgb(13 12 11 / 0.95),
+    rgb(13 12 11 / 0.15) 55%,
+    transparent
+  );
+}
+
+.portrait-caption {
+  @apply absolute inset-x-0 bottom-0 p-4;
+}
+
+/* Intereses y stack */
+.about-label {
+  @apply text-[11px] uppercase tracking-[0.18em] text-white/60;
+}
+
+/* Filosofía */
+.philosophy-art {
+  @apply pointer-events-none absolute inset-0 h-full w-full object-cover opacity-20;
+}
+
+.philosophy-overlay {
+  @apply pointer-events-none absolute inset-0;
+  background-image: linear-gradient(
+    to right,
+    rgb(13 12 11 / 0.95),
+    rgb(13 12 11 / 0.8) 55%,
+    rgb(13 12 11 / 0.4)
+  );
+}
+
+.philosophy-quote {
+  @apply mt-3 max-w-xl text-balance text-lg font-medium leading-relaxed sm:text-xl;
+  color: var(--color-cal-50);
+}
+
+/* Contacto */
+.contact-link {
+  @apply flex items-center gap-3 rounded-xl border border-white/5 bg-white/[0.03] px-3 py-2 text-sm text-white/80 transition-all duration-200 hover:border-[#d8bf9b]/25 hover:bg-white/[0.07] hover:text-white;
+}

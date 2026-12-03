@@ -1,7 +1,11 @@
 import { Routes } from '@angular/router';
-import { Home } from './pages/home/home'; // Ajusta el nombre de la clase según cómo se generó
+import { Home } from './pages/home/home';
 
 export const routes: Routes = [
   { path: '', component: Home },
-  { path: '**', redirectTo: '' }
+  {
+    path: 'about',
+    loadComponent: () => import('./pages/about/about').then((module) => module.About),
+  },
+  { path: '**', redirectTo: '' },
 ];
