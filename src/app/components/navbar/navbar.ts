@@ -1,11 +1,10 @@
 import { Component, signal, inject } from '@angular/core';
 import { RouterLink, RouterLinkActive } from '@angular/router';
-import { TranslateService } from '@ngx-translate/core';
+import { TranslatePipe, TranslateService } from '@ngx-translate/core';
+
 @Component({
   selector: 'app-navbar',
-  imports: [RouterLink, RouterLinkActive],
-  standalone: true,
-  styleUrl: './navbar.css',
+  imports: [RouterLink, RouterLinkActive, TranslatePipe],
   templateUrl: './navbar.html',
 })
 export class Navbar {
@@ -16,6 +15,7 @@ export class Navbar {
     this.currentLang = lang;
     this.translate.use(lang);
   }
+
   readonly menuOpen = signal(false);
 
   toggleMenu(): void {

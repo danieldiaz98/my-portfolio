@@ -1,34 +1,65 @@
-<nav aria-label="Main navigation" class="fixed top-0 inset-x-0 z-50 bg-zinc-900/95 backdrop-blur-md border-b border-white/20 font-mono text-white">
-  <div class="max-w-4xl mx-auto h-16 px-4 sm:px-6 flex items-center justify-between">
-
-    <a routerLink="/" (click)="closeMenu()" class="flex items-center gap-2 text-sm sm:text-base font-bold hover:opacity-80 transition-opacity">
+<nav
+  aria-label="Main navigation"
+  class="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-volcanic-950/85 font-mono text-cal-100 backdrop-blur-xl"
+>
+  <div class="mx-auto flex h-16 max-w-5xl items-center justify-between px-4 sm:px-6 2xl:max-w-6xl">
+    <a
+      routerLink="/"
+      (click)="closeMenu()"
+      class="flex items-center gap-2 text-sm font-bold transition-opacity duration-200 hover:opacity-80 sm:text-base"
+    >
       <span>Daniel Díaz</span>
-      <span class="text-[#b39e88]" aria-hidden="true">/</span>
+      <span class="text-ochre-500" aria-hidden="true">/</span>
     </a>
 
-    <div class="hidden sm:flex items-center gap-1">
-      <a routerLink="/" routerLinkActive="bg-white/10 text-[#e6d5c3]" [routerLinkActiveOptions]="{ exact: true }"
-        class="px-3 py-2 rounded-[10px] text-sm transition-colors hover:bg-white/10 hover:opacity-80">Home</a>
-      <a [routerLink]="['/']" fragment="projects"
-        class="px-3 py-2 rounded-[10px] text-sm transition-colors hover:bg-white/10 hover:opacity-80">Projects</a>
+    <div class="hidden items-center gap-1 sm:flex">
+      <a
+        routerLink="/"
+        routerLinkActive="nav-link--active"
+        [routerLinkActiveOptions]="{ exact: true }"
+        class="nav-link"
+      >
+        {{ 'NAV.HOME' | translate }}
+      </a>
+      <a routerLink="/about" routerLinkActive="nav-link--active" class="nav-link">
+        {{ 'NAV.ABOUT' | translate }}
+      </a>
+      <a routerLink="/" fragment="projects" class="nav-link">
+        {{ 'NAV.PROJECTS' | translate }}
+      </a>
 
-      <span class="mx-2 h-5 w-px bg-white/20" aria-hidden="true"></span>
+      <span class="mx-2 h-5 w-px bg-white/15" aria-hidden="true"></span>
 
       <div class="flex items-center gap-1">
-        <a class="p-2 hover:opacity-80 transition-opacity" href="https://www.linkedin.com/in/daniel-diazgarcia" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-          <img src="/assets/linkedin.png" class="w-5 h-5 sm:w-6 sm:h-6" alt="LinkedIn">
+        <a
+          class="rounded-xl p-2 transition-colors duration-200 hover:bg-white/10"
+          href="https://www.linkedin.com/in/daniel-diazgarcia"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn"
+        >
+          <img src="/assets/linkedin.png" class="h-5 w-5 sm:h-6 sm:w-6" alt="" loading="lazy" />
         </a>
-        <a class="p-2 hover:opacity-80 transition-opacity" href="https://github.com/danieldiaz98" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-          <img src="/assets/github.png" class="w-5 h-5 sm:w-6 sm:h-6" alt="GitHub">
+        <a
+          class="rounded-xl p-2 transition-colors duration-200 hover:bg-white/10"
+          href="https://github.com/danieldiaz98"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub"
+        >
+          <img src="/assets/github.png" class="h-5 w-5 sm:h-6 sm:w-6" alt="" loading="lazy" />
         </a>
-        <a class="p-2 hover:opacity-80 transition-opacity" href="mailto:danieldiaz.g98@gmail.com" aria-label="Email">
-          <img src="/assets/mail.png" class="w-5 h-5 sm:w-6 sm:h-6" alt="Email">
+        <a
+          class="rounded-xl p-2 transition-colors duration-200 hover:bg-white/10"
+          href="mailto:danieldiaz.g98@gmail.com"
+          aria-label="Email"
+        >
+          <img src="/assets/mail.png" class="h-5 w-5 sm:h-6 sm:w-6" alt="" loading="lazy" />
         </a>
       </div>
 
-      <span class="mx-2 h-5 w-px bg-white/20" aria-hidden="true"></span>
+      <span class="mx-2 h-5 w-px bg-white/15" aria-hidden="true"></span>
 
-      <!-- Selector de idioma (Desktop) -->
       <div class="lang-switcher" role="group" aria-label="Language selector">
         <button
           type="button"
@@ -51,15 +82,34 @@
       </div>
     </div>
 
-    <button type="button" (click)="toggleMenu()" [attr.aria-expanded]="menuOpen()" aria-controls="mobile-menu"
+    <button
+      type="button"
+      (click)="toggleMenu()"
+      [attr.aria-expanded]="menuOpen()"
+      aria-controls="mobile-menu"
       [attr.aria-label]="menuOpen() ? 'Close menu' : 'Open menu'"
-      class="sm:hidden p-2 rounded-[10px] border border-white/40 bg-white/5 hover:bg-white/10 transition-colors">
+      class="rounded-xl border border-white/20 bg-white/5 p-2 transition-colors duration-200 hover:bg-white/10 sm:hidden"
+    >
       @if (menuOpen()) {
-        <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <svg
+          class="h-5 w-5"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+          stroke-width="1.5"
+          aria-hidden="true"
+        >
           <path stroke-linecap="round" d="m6 18 12-12M6 6l12 12" />
         </svg>
       } @else {
-        <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <svg
+          class="h-5 w-5"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+          stroke-width="1.5"
+          aria-hidden="true"
+        >
           <path stroke-linecap="round" d="M3.75 6.75h16.5M3.75 12h16.5M3.75 17.25h16.5" />
         </svg>
       }
@@ -67,28 +117,62 @@
   </div>
 
   @if (menuOpen()) {
-    <div id="mobile-menu" class="sm:hidden border-t border-white/20 bg-zinc-900/95 backdrop-blur-md px-4 pb-4">
+    <div
+      id="mobile-menu"
+      class="border-t border-white/10 bg-volcanic-950/95 px-4 pb-4 backdrop-blur-xl sm:hidden"
+    >
       <div class="flex flex-col gap-1 pt-3">
-        <a routerLink="/" routerLinkActive="bg-white/10 text-[#e6d5c3]" [routerLinkActiveOptions]="{ exact: true }" (click)="closeMenu()"
-          class="px-3 py-2 rounded-[10px] text-sm transition-colors hover:bg-white/10">Home</a>
-        <a [routerLink]="['/']" fragment="projects" (click)="closeMenu()"
-          class="px-3 py-2 rounded-[10px] text-sm transition-colors hover:bg-white/10">Projects</a>
+        <a
+          routerLink="/"
+          routerLinkActive="nav-link--active"
+          [routerLinkActiveOptions]="{ exact: true }"
+          (click)="closeMenu()"
+          class="nav-link"
+        >
+          {{ 'NAV.HOME' | translate }}
+        </a>
+        <a
+          routerLink="/about"
+          routerLinkActive="nav-link--active"
+          (click)="closeMenu()"
+          class="nav-link"
+        >
+          {{ 'NAV.ABOUT' | translate }}
+        </a>
+        <a routerLink="/" fragment="projects" (click)="closeMenu()" class="nav-link">
+          {{ 'NAV.PROJECTS' | translate }}
+        </a>
       </div>
 
-      <div class="flex items-center justify-between pt-3 mt-3 border-t border-white/20">
-        <div class="flex items-center gap-4">
-          <a class="p-2 hover:opacity-80 transition-opacity" href="https://www.linkedin.com/in/daniel-diazgarcia" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-            <img src="/assets/linkedin.png" class="w-6 h-6" alt="LinkedIn">
+      <div class="mt-3 flex items-center justify-between border-t border-white/10 pt-3">
+        <div class="flex items-center gap-2">
+          <a
+            class="rounded-xl p-2 transition-colors duration-200 hover:bg-white/10"
+            href="https://www.linkedin.com/in/daniel-diazgarcia"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+          >
+            <img src="/assets/linkedin.png" class="h-6 w-6" alt="" loading="lazy" />
           </a>
-          <a class="p-2 hover:opacity-80 transition-opacity" href="https://github.com/danieldiaz98" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-            <img src="/assets/github.png" class="w-6 h-6" alt="GitHub">
+          <a
+            class="rounded-xl p-2 transition-colors duration-200 hover:bg-white/10"
+            href="https://github.com/danieldiaz98"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+          >
+            <img src="/assets/github.png" class="h-6 w-6" alt="" loading="lazy" />
           </a>
-          <a class="p-2 hover:opacity-80 transition-opacity" href="mailto:danieldiaz.g98@gmail.com" aria-label="Email">
-            <img src="/assets/mail.png" class="w-6 h-6" alt="Email">
+          <a
+            class="rounded-xl p-2 transition-colors duration-200 hover:bg-white/10"
+            href="mailto:danieldiaz.g98@gmail.com"
+            aria-label="Email"
+          >
+            <img src="/assets/mail.png" class="h-6 w-6" alt="" loading="lazy" />
           </a>
         </div>
 
-        <!-- Selector de idioma (Móvil) -->
         <div class="lang-switcher" role="group" aria-label="Language selector">
           <button
             type="button"
