@@ -13,7 +13,7 @@
 
     <div class="bento-grid md:grid-cols-2">
       @for (project of projects; track project.title) {
-        <article class="bento-card bento-card--interactive justify-between gap-4">
+        <app-bento-card extraClass="justify-between gap-4">
           <div class="space-y-2">
             <h3 class="bento-title">{{ project.title }}</h3>
             <p class="bento-text">{{ project.description | translate }}</p>
@@ -57,7 +57,7 @@
               </a>
             }
           </div>
-        </article>
+        </app-bento-card>
       }
     </div>
   </div>
