@@ -5,6 +5,7 @@ import { TranslatePipe, TranslateService } from '@ngx-translate/core';
 @Component({
   selector: 'app-navbar',
   imports: [RouterLink, RouterLinkActive, TranslatePipe],
+  styleUrl: './navbar.css',
   templateUrl: './navbar.html',
 })
 export class Navbar {
