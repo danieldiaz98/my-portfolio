@@ -20,7 +20,7 @@
   "PERSONAL": {
     "TITLE": "Datos Personales",
     "LOCATION": "Ubicación: Las Palmas de Gran Canaria, España",
-    "EMAIL": "Email: danieldiaz.g98@gmail.com",
+    "EMAIL_LABEL": "Email",
     "COPY": "Copiar",
     "COPIED": "Copiado ✓"
   },
@@ -34,6 +34,14 @@
     "FRAMEWORKS": "Frameworks",
     "STYLES": "Estilos",
     "TESTING": "Testing"
+  },
+  "HOME": {
+    "CTA": {
+      "EYEBROW": "Más allá del CV",
+      "TITLE": "La persona detrás del código",
+      "BODY": "Descubre mi historia, la filosofía que guía cómo construyo productos y lo que mantiene mi curiosidad fuera del trabajo.",
+      "ACTION": "Conóceme mejor"
+    }
   },
   "PROJECTS": {
     "EYEBROW": "Trabajo seleccionado",
@@ -59,8 +67,6 @@
     "TITLE": "Construyo software con la calma de un volcán y la claridad del Atlántico.",
     "INTRO": "Soy Daniel, ingeniero de software desde Las Palmas de Gran Canaria. Me gusta convertir problemas complejos en experiencias simples y bien cuidadas: desde los modelos de datos y las APIs hasta el último píxel de una interfaz.",
     "BODY": "Mi camino une el desarrollo full-stack en el sector de la automoción con un interés creciente por la arquitectura frontend y la IA. Disfruto en equipos donde importan el oficio, la curiosidad y el código limpio.",
-    "LOCATION": "Las Palmas de Gran Canaria · España",
-    "STATUS": "Abierto a nuevas oportunidades",
     "PORTRAIT_ALT": "Retrato de Daniel Díaz García",
     "PORTRAIT_CAPTION": "Daniel Díaz García",
     "PORTRAIT_SUBCAPTION": "Ingeniero de Software · Islas Canarias",
@@ -88,11 +94,6 @@
       "EYEBROW": "Caja de herramientas",
       "TITLE": "Stack y foco",
       "CURRENTLY": "Actualmente",
-      "GROUPS": {
-        "FRONTEND": "Frontend",
-        "BACKEND": "Backend",
-        "DATA": "Datos"
-      },
       "CURRENTLY_ITEMS": {
         "BUILDING": "Construyendo productos full-stack con Angular y .NET",
         "LEARNING": "Explorando agentes de IA con LangChain",

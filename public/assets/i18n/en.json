@@ -20,7 +20,7 @@
   "PERSONAL": {
     "TITLE": "Personal Data",
     "LOCATION": "Location: Las Palmas de Gran Canaria, Spain",
-    "EMAIL": "Email: danieldiaz.g98@gmail.com",
+    "EMAIL_LABEL": "Email",
     "COPY": "Copy",
     "COPIED": "Copied ✓"
   },
@@ -34,6 +34,14 @@
     "FRAMEWORKS": "Frameworks",
     "STYLES": "Styles",
     "TESTING": "Testing"
+  },
+  "HOME": {
+    "CTA": {
+      "EYEBROW": "Beyond the CV",
+      "TITLE": "The person behind the code",
+      "BODY": "Discover my story, the philosophy that guides how I build products and what keeps me curious outside of work.",
+      "ACTION": "Read more about me"
+    }
   },
   "PROJECTS": {
     "EYEBROW": "Selected work",
@@ -59,8 +67,6 @@
     "TITLE": "I build software with the calm of a volcano and the clarity of the Atlantic.",
     "INTRO": "I'm Daniel, a software engineer from Las Palmas de Gran Canaria. I like turning complex problems into simple, well-crafted experiences: from data models and APIs to the last pixel of an interface.",
     "BODY": "My path combines full-stack development in the automotive sector with a growing focus on frontend architecture and AI. I work best in teams where craft, curiosity and clean code matter.",
-    "LOCATION": "Las Palmas de Gran Canaria · Spain",
-    "STATUS": "Open to new opportunities",
     "PORTRAIT_ALT": "Portrait of Daniel Díaz García",
     "PORTRAIT_CAPTION": "Daniel Díaz García",
     "PORTRAIT_SUBCAPTION": "Software Engineer · Canary Islands",
@@ -88,11 +94,6 @@
       "EYEBROW": "Toolbox",
       "TITLE": "Stack & focus",
       "CURRENTLY": "Currently",
-      "GROUPS": {
-        "FRONTEND": "Frontend",
-        "BACKEND": "Backend",
-        "DATA": "Data"
-      },
       "CURRENTLY_ITEMS": {
         "BUILDING": "Building full-stack products with Angular & .NET",
         "LEARNING": "Exploring AI agents with LangChain",
