@@ -5,25 +5,16 @@
 
   <div class="about-container">
     <div class="bento-grid md:grid-cols-6">
-      <article class="bento-card bento-card--interactive md:col-span-4">
+      <app-bento-card extraClass="md:col-span-4">
         <p class="bento-eyebrow">{{ 'ABOUT.EYEBROW' | translate }}</p>
         <h1 class="about-hero-title">{{ 'ABOUT.TITLE' | translate }}</h1>
         <div class="about-hero-body">
           <p>{{ 'ABOUT.INTRO' | translate }}</p>
           <p>{{ 'ABOUT.BODY' | translate }}</p>
         </div>
-        <div class="mt-auto flex flex-wrap gap-2 pt-5">
-          <span class="chip gap-2">
-            <span class="status-dot" aria-hidden="true"></span>
-            {{ 'ABOUT.STATUS' | translate }}
-          </span>
-          <span class="chip">{{ 'ABOUT.LOCATION' | translate }}</span>
-        </div>
-      </article>
+      </app-bento-card>
 
-      <article
-        class="bento-card bento-card--interactive group p-2 md:col-span-2 md:row-span-2"
-      >
+      <app-bento-card extraClass="group p-2 md:col-span-2 md:row-span-2">
         <div class="portrait-frame">
           <img
             src="/assets/itsme.jpeg"
@@ -41,9 +32,9 @@
             </p>
           </div>
         </div>
-      </article>
+      </app-bento-card>
 
-      <article class="bento-card bento-card--interactive md:col-span-2">
+      <app-bento-card extraClass="md:col-span-2">
         <p class="bento-eyebrow">{{ 'ABOUT.INTERESTS.EYEBROW' | translate }}</p>
         <h2 class="bento-title mt-2">{{ 'ABOUT.INTERESTS.TITLE' | translate }}</h2>
         <div class="mt-4 flex flex-wrap gap-2">
@@ -58,26 +49,13 @@
             </span>
           }
         </div>
-      </article>
+      </app-bento-card>
 
-      <article class="bento-card bento-card--interactive md:col-span-2">
+      <app-bento-card extraClass="md:col-span-2">
         <p class="bento-eyebrow">{{ 'ABOUT.STACK.EYEBROW' | translate }}</p>
         <h2 class="bento-title mt-2">{{ 'ABOUT.STACK.TITLE' | translate }}</h2>
 
-        <div class="mt-4 space-y-3">
-          @for (group of stackGroups; track group.labelKey) {
-            <div>
-              <p class="about-label">{{ group.labelKey | translate }}</p>
-              <div class="mt-1.5 flex flex-wrap gap-1.5">
-                @for (item of group.items; track item) {
-                  <span class="chip px-2.5 py-0.5">{{ item }}</span>
-                }
-              </div>
-            </div>
-          }
-        </div>
-
-        <div class="mt-4 border-t border-white/10 pt-3">
+        <div class="mt-4">
           <p class="about-label">{{ 'ABOUT.STACK.CURRENTLY' | translate }}</p>
           <ul class="mt-2 space-y-1.5">
             @for (itemKey of currently; track itemKey) {
@@ -91,9 +69,9 @@
             }
           </ul>
         </div>
-      </article>
+      </app-bento-card>
 
-      <article class="bento-card bento-card--interactive md:col-span-4">
+      <app-bento-card extraClass="md:col-span-4">
         <img
           src="/assets/cesar.jpg"
           alt=""
@@ -112,9 +90,9 @@
             — {{ 'ABOUT.PHILOSOPHY.SIGNATURE' | translate }}
           </p>
         </div>
-      </article>
+      </app-bento-card>
 
-      <article class="bento-card bento-card--interactive md:col-span-2">
+      <app-bento-card extraClass="md:col-span-2">
         <p class="bento-eyebrow">{{ 'ABOUT.CONTACT.EYEBROW' | translate }}</p>
         <h2 class="bento-title mt-2">{{ 'ABOUT.CONTACT.TITLE' | translate }}</h2>
         <p class="bento-text mt-2">{{ 'ABOUT.CONTACT.BODY' | translate }}</p>
@@ -157,7 +135,7 @@
             </a>
           }
         </div>
-      </article>
+      </app-bento-card>
     </div>
   </div>
 </main>

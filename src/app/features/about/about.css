@@ -52,7 +52,7 @@
   @apply absolute inset-x-0 bottom-0 p-4;
 }
 
-/* Intereses y stack */
+/* Intereses y foco actual */
 .about-label {
   @apply text-[11px] uppercase tracking-[0.18em] text-white/60;
 }
