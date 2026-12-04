@@ -100,6 +100,14 @@
               }
             </div>
           }
+        </app-bento-card>
+      }
+    </div>
+
+    <div class="bento-grid md:grid-cols-3">
+      @for (group of skillCategories; track group.titleKey) {
+        <app-bento-card>
+          <app-section-heading [titleKey]="group.titleKey" />
 
           @if (group.chips) {
             <div class="mt-4 flex flex-wrap gap-2">

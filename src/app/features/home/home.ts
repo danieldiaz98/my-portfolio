@@ -21,7 +21,8 @@ export class Home implements OnDestroy {
   protected readonly email = this.portfolio.email;
   protected readonly cvPath = this.portfolio.cvPath;
   protected readonly experience = this.portfolio.experience;
-  protected readonly skillGroups = this.portfolio.skills;
+  protected readonly skillGroups = this.portfolio.skills.filter((group) => group.lines);
+  protected readonly skillCategories = this.portfolio.skills.filter((group) => group.chips);
 
   protected readonly copied = signal(false);
 
